@@ -6,35 +6,39 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/10 09:53:33 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/11 11:32:01 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-typedef	struct s_noods
+typedef struct s_noods
 {
-	int	value;
-	int index;
-	s_noods	*next;
-}	t_noods;
+	int			value;
+	int			index;
+	t_noods		*next;
+}				t_noods;
 
 typedef struct s_stack
 {
-	t_noods *head;
-	t_noods *end;
-	int	size;
-}	t_stack;
+	t_noods		*head;
+	t_noods		*end;
+	int			size;
+}				t_stack;
 
-typedef struct	s_config
+typedef struct s_config
 {
-	int strategy;
-	int	bench;
-}	t_config;
+	int			strategy;
+	int			bench;
+}				t_config;
 
-typedef	struct s_all
+typedef struct s_all
 {
-	t_stack a;
-	t_stack b;
-	t_config cfg;
-	int	ops[11];
-	double	disorder;
-}	t_all;
+	t_stack		a;
+	t_stack		b;
+	t_config	cfg;
+	int			ops[11];
+	double		disorder;
+}				t_all;
+
+int				is_valid_int(char *str);
+int				has_duplicate(t_stack stack, int value);
+int				str_to_int(const char *num);
