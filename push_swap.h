@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 15:32:51 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/12 17:42:41 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,5 +47,6 @@ typedef struct s_all
 int					is_valid_int(char *str);
 int					has_duplicate(t_stack stack, int value);
 int					str_to_int(const char *num);
+int					add_stack_back(t_stack *pil, int val);
 
 #endif

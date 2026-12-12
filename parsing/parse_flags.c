@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 10:18:49 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 15:51:13 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/12 16:26:58 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 static int	is_flag(char *flag)
 {
 	size_t		len;
-	const char	*flags[5] = {"small", "medium", "complex", "adaptive", "bench"};
+	const char	*flags[5] = {"simple", "medium", "complex", "adaptive", "bench"};
 	int			i;
 
 	i = 0;
