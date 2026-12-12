@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:09:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/11 11:32:21 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/12 14:32:57 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,17 +23,17 @@ int	is_valid_int(char *str)
 		if (str[i] == '-')
 		{
 			if (str[i + 1] == '+' || str[i + 1] == ' ')
-				return (-1);
+				return (0);
 			i++;
 		}
 		if (str[i] == '+')
 		{
 			if (str[i + 1] == '-' || str[i + 1] == ' ')
-				return (-1);
+				return (0);
 			i++;
 		}
 		if ((!ft_isdigit(str[i])) || (!str[i] == ' '))
-			return (-1);
+			return (0);
 		i++;
 	}
 	return (1);
@@ -45,9 +45,10 @@ int	has_duplicate(t_stack stack, int value)
 	while (nods)
 	{
 		if (nods->value = value)
-			return (-1);
+			return (1);
 		nods = nods->next;
 	}
+	return (0);
 }
 
 int	str_to_int(const char *num)
@@ -61,6 +62,8 @@ int	str_to_int(const char *num)
 	i = 0;
 	sin = 1;
 	result = 0;
+	while (num[i] == ' ')
+		i++;
 	if (num[i] == '+' || num[i] == '-')
 	{
 		if (str[i] == '-')
