@@ -22,10 +22,11 @@ int	parse_args(t_all ctx, int ac, char **av)
 	j = 0;
 	while (i < ac)
 	{
-		if (parse_flags(ac, av, ctx))
+		while (parse_flags(ac, av, ctx))
 			i++;
 		if (!is_valid_int(av[i]))
 			return (-1);
+		added_int(ctx, av[i]);
 	}
 }
 
@@ -37,14 +38,13 @@ void	added_int(t_all ctx, char *values)
 
 	i = 0;
 	val = 0;
-	sign = 1;
 	while (values[i])
 	{
-		if (ft_isdigit(values[i]))
-			val = str_to_int(&values[i]);
+		val = str_to_int(&values[i]);
 		if (has_duplicate(ctx.a, val))
 			return (-1);
-		// ctx.a.head = val;
-		i++;
+		ctx.a.head->value = val;
+		while (values[i] == ' ')
+			i++;
 	}
 }

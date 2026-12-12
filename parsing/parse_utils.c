@@ -61,6 +61,8 @@ int	str_to_int(const char *num)
 	i = 0;
 	sin = 1;
 	result = 0;
+	while (num[i] == ' ')
+		i++;
 	if (num[i] == '+' || num[i] == '-')
 	{
 		if (str[i] == '-')
