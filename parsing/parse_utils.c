@@ -6,18 +6,40 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:09:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 14:32:57 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/12 15:47:22 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../libft/libft.h"
 #include "push_swap.h"
 
+int	valid_sign(char *str)
+{
+	int	i;
+
+	i = 0;
+	while (str[i])
+	{
+		if (str[i] == '-' || str[i] == '+')
+		{
+			if (i > 0)
+			{
+				if (str[i - 1] != ' ')
+					return (0);
+			}
+		}
+		i++;
+	}
+	return (1);
+}
+
 int	is_valid_int(char *str)
 {
 	int	i;
 
 	i = 0;
+	if (!str || !valid_sign(str))
+		return (0);
 	while (str[i])
 	{
 		if (str[i] == '-')
@@ -32,7 +54,7 @@ int	is_valid_int(char *str)
 				return (0);
 			i++;
 		}
-		if ((!ft_isdigit(str[i])) || (!str[i] == ' '))
+		if ((!ft_isdigit(str[i])))
 			return (0);
 		i++;
 	}
@@ -44,7 +66,7 @@ int	has_duplicate(t_stack stack, int value)
 	t_noods *nods = stack.head;
 	while (nods)
 	{
-		if (nods->value = value)
+		if (nods->value == value)
 			return (1);
 		nods = nods->next;
 	}
