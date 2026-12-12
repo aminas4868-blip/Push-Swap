@@ -6,14 +6,14 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/11 11:57:45 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/12 14:36:10 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include "../libft/libft.h"
 
-int	parse_args(t_all ctx, int ac, char **av)
+int	parse_args(t_all *ctx, int ac, char **av)
 {
 	int	i;
 	int j = 0;
@@ -25,9 +25,10 @@ int	parse_args(t_all ctx, int ac, char **av)
 		while (parse_flags(ac, av, ctx))
 			i++;
 		if (!is_valid_int(av[i]))
-			return (-1);
-		added_int(ctx, av[i]);
+			return (0);
+		added_int(*ctx, av[i]);
 	}
+	return (1);
 }
 
 void	added_int(t_all ctx, char *values)
