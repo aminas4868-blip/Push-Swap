@@ -6,7 +6,7 @@
 /*   By: arnmoral <arnmoral@student.42lyon.fr>     #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/10 22:09:54 by arnmoral         #+#    #+#              */
-/*   Updated: 2026/12/10 23:31:30 by arnmoral        ###   ########.fr        */
+/*   Updated: 2026/12/13 00:41:13 by arnmoral        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,8 @@ static void	swap(t_stack *ps)
 	first->next = second->next;
 	second->next = first;
 	ps->head = second;
+	if (ps->size == 2)
+		ps->end = first;
 }
 
 void	sa(t_all *all)
