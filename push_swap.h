@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/13 15:30:20 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/13 16:47:57 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,7 +64,7 @@ typedef struct s_all
 	t_stack			a;
 	t_stack			b;
 	t_config		cfg;
-	int			ops[OP_COUNT];
+	int				ops[OP_COUNT];
 	double			disorder;
 }					t_all;
 
@@ -89,4 +89,5 @@ int					find_min_pos(t_stack *stack);
 int					find_max_pos(t_stack *stack);
 void				bring_top_a(t_all *all, int pos);
 void				sort_simple(t_all *all);
+void				sort_complex(t_all *ctx);
 #endif
