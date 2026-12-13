@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 10:18:49 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 16:26:58 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/13 15:30:38 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,14 +33,17 @@ static int	is_flag(char *flag)
 	return (-1);
 }
 
-static void	apply_flags(t_all ctx, char *flag)
+static int	apply_flags(t_all *ctx, char *flag)
 {
-	if (is_flag(flag) == -1)
+	int	flg;
+
+	flg = is_flag(flag);
+	if (flg == -1)
 		return (-1);
-	if (is_flag(flag) == 4)
-		ctx.cfg.bench = 1;
-	if (is_flag(flag) < 4)
-		ctx.cfg.strategy = is_flag(flag);
+	if (flg == 4)
+		ctx->cfg.bench = 1;
+	if (flg < 4)
+		ctx->cfg.strategy = is_flag(flag);
 }
 
 int	parse_flags(int ac, char **av, t_all *ctx)
@@ -61,7 +64,7 @@ int	parse_flags(int ac, char **av, t_all *ctx)
 					return (-1);
 				else
 				{
-					apply_flags(*ctx, &av[i][j]);
+					apply_flags(ctx, &av[i][j]);
 					return (1);
 				}
 			}

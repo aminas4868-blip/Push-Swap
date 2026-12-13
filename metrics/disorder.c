@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 14:34:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/13 15:01:47 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/13 15:10:54 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,10 @@ double	compute_disorder(t_stack *a)
 	double	mistakes;
 	double	total_pairs;
 	t_noods	*nods1;
-	t_noods *nods2;
+	t_noods	*nods2;
 
+	if ((!a->head) || (!a->head->next))
+		return (0);
 	nods1 = a->head;
 	mistakes = 0;
 	total_pairs = 0;
