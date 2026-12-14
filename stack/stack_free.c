@@ -6,11 +6,10 @@
 /*   By: arnmoral <arnmoral@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 23:05:42 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/14 23:08:37 by arnmoral         ###   ########.fr       */
+/*   Updated: 2026/12/14 23:44:15 by arnmoral         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../push_swap.h"
-#include <stdlib.h>
 
 void	free_stack(t_stack *stack)
 {
