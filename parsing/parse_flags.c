@@ -6,7 +6,7 @@
 /*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 10:18:49 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 09:57:26 by anas             ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 23:36:14 by arnmoral         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,14 @@
 static int	is_flag(char *flag)
 {
 	size_t		len;
-	const char	*flags[5] = {"simple", "medium", "complex", "adaptive", "bench"};
+	const char	*flags[5];
 	int			i;
 
+	flags[0] = "simple";
+	flags[1] = "medium";
+	flags[2] = "complex";
+	flags[3] = "adaptive";
+	flags[4] = "bench";
 	i = 0;
 	len = ft_strlen(flag);
 	while (i < 5)
@@ -52,7 +57,7 @@ int	parse_flags(int ac, char **av, t_all *ctx)
 	int	i;
 	int	j;
 
-	i = 1;
+	i = 0;
 	j = 0;
 	while (i < ac && av[i])
 	{

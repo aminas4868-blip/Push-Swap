@@ -16,6 +16,7 @@ SRCS		= main.c \
 			  parsing/parse_utils.c \
 			  metrics/disorder.c \
 			  metrics/benchmark.c \
+			  metrics/benchmark_utils.c \
 			  sorting/sort_simple.c \
 			  sorting/sort_complex.c \
 			  sorting/sort_adaptive.c \
@@ -28,7 +29,8 @@ SRCS		= main.c \
 			  operations/swap.c \
 			  stack/stack_index.c \
 			  stack/stack_init.c \
-			  stack/stack_utils.c
+			  stack/stack_utils.c \
+			  stack/stack_free.c
 
 OBJS		= $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
 

@@ -6,7 +6,7 @@
 /*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 09:54:05 by anas             ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 23:37:27 by arnmoral         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,15 +38,21 @@ static int	added_int(t_all *ctx, char *values)
 int	parse_args(t_all *ctx, int ac, char **av)
 {
 	int	i;
+	int	flag;
 
 	i = 1;
 	while (i < ac)
 	{
-		while (parse_flags(ac, &av[i], ctx))
-			i++;
-		if (!is_valid_int(av[i]))
+		flag = parse_flags(1, &av[i], ctx);
+		if (flag == -1)
 			return (0);
-		added_int(ctx, av[i]);
+		if (flag == 0)
+		{
+			if (!is_valid_int(av[i]))
+				return (0);
+			if (!added_int(ctx, av[i]))
+				return (0);
+		}
 		i++;
 	}
 	return (1);

@@ -6,7 +6,7 @@
 /*   By: arnmoral <arnmoral@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 01:45:30 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/14 02:12:16 by arnmoral         ###   ########.fr       */
+/*   Updated: 2026/12/14 23:04:01 by arnmoral         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,4 +57,12 @@ static void	print_operations(t_all *all)
 	print_op(" rrb", all->ops[OP_RRB]);
 	print_op(" rrr", all->ops[OP_RRR]);
 	ft_putchar_fd('\n', 2);
+}
+
+void	print_bench(t_all *all)
+{
+	print_disorder(all);
+	print_strategy(all);
+	print_total(all);
+	print_operations(all);
 }

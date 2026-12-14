@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 17:22:23 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 17:41:12 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 23:27:27 by arnmoral         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ int	add_stack_back(t_stack *pil, int val)
 	if (!pil->head)
 	{
 		pil->head = nods;
-		pil->head = nods;
+		pil->end = nods;
 	}
 	else
 	{

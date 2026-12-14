@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:09:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 15:47:22 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 23:35:07 by arnmoral         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ int	is_valid_int(char *str)
 	int	i;
 
 	i = 0;
-	if (!str || !valid_sign(str))
+	if (!str || !str[0] || !valid_sign(str))
 		return (0);
 	while (str[i])
 	{
@@ -63,7 +63,9 @@ int	is_valid_int(char *str)
 
 int	has_duplicate(t_stack stack, int value)
 {
-	t_noods *nods = stack.head;
+	t_noods	*nods;
+
+	nods = stack.head;
 	while (nods)
 	{
 		if (nods->value == value)
@@ -80,7 +82,7 @@ int	str_to_int(const char *num)
 	int		i;
 	char	*str;
 
-	str = (char *)num;
+	str = (char *) num;
 	i = 0;
 	sin = 1;
 	result = 0;
