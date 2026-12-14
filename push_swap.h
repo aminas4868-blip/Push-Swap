@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/13 16:47:57 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 07:33:21 by anas             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,5 +89,10 @@ int					find_min_pos(t_stack *stack);
 int					find_max_pos(t_stack *stack);
 void				bring_top_a(t_all *all, int pos);
 void				sort_simple(t_all *all);
-void				sort_complex(t_all *ctx);
+void				bring_top_b(t_all *all, int pos);
+void				sort_medium(t_all *all);
+void				sort_adaptive(t_all *all);
+void				sort_dispatch(t_all *all);
+void				sort_complex(t_all *all);
+
 #endif

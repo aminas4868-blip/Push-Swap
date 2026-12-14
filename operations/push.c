@@ -6,7 +6,7 @@
 /*   By: arnmoral <arnmoral@student.42lyon.fr>     #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/10 23:09:54 by arnmoral         #+#    #+#              */
-/*   Updated: 2026/12/11 10:33:07 by arnmoral        ###   ########.fr        */
+/*   Updated: 2026/12/14 01:42:52 by arnmoral        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,11 +34,13 @@ static void	push_node(t_stack *src, t_stack *dst)
 void	pa(t_all *all)
 {
 	push_node(&all->b, &all->a);
+	all->ops[OP_PA]++;
 	write(1, "pa\n", 3);
 }
 
 void	pb(t_all *all)
 {
 	push_node(&all->a, &all->b);
+	all->ops[OP_PB]++;
 	write(1, "pb\n", 3);
 }

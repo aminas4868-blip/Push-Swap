@@ -6,7 +6,7 @@
 /*   By: arnmoral <arnmoral@student.42lyon.fr>     #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/10 23:45:59 by arnmoral         #+#    #+#              */
-/*   Updated: 2026/12/13 00:41:11 by arnmoral        ###   ########.fr        */
+/*   Updated: 2026/12/14 01:43:54 by arnmoral        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,12 +29,14 @@ static void	rotate(t_stack *s)
 void	ra(t_all *all)
 {
 	rotate(&all->a);
+	all->ops[OP_RA]++;
 	write(1, "ra\n", 3);
 }
 
 void	rb(t_all *all)
 {
 	rotate(&all->b);
+	all->ops[OP_RB]++;
 	write(1, "rb\n", 3);
 }
 
@@ -42,5 +44,6 @@ void	rr(t_all *all)
 {
 	rotate(&all->a);
 	rotate(&all->b);
+	all->ops[OP_RR]++;
 	write(1, "rr\n", 3);
 }
