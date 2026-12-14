@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_args.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/12 17:52:59 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 09:54:05 by anas             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,6 @@ static int	added_int(t_all *ctx, char *values)
 int	parse_args(t_all *ctx, int ac, char **av)
 {
 	int	i;
-	int	len;
 
 	i = 1;
 	while (i < ac)

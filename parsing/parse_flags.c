@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_flags.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 10:18:49 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/13 15:30:38 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 09:57:26 by anas             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,7 @@ static int	apply_flags(t_all *ctx, char *flag)
 		ctx->cfg.bench = 1;
 	if (flg < 4)
 		ctx->cfg.strategy = is_flag(flag);
+	return (1);
 }
 
 int	parse_flags(int ac, char **av, t_all *ctx)

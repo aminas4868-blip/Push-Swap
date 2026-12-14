@@ -6,7 +6,7 @@
 /*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 07:33:21 by anas             ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 09:56:41 by anas             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,6 +72,8 @@ int					is_valid_int(char *str);
 int					has_duplicate(t_stack stack, int value);
 int					str_to_int(const char *num);
 int					add_stack_back(t_stack *pil, int val);
+int					parse_args(t_all *ctx, int ac, char **av);
+int					parse_flags(int ac, char **av, t_all *ctx);
 void				pa(t_all *all);
 void				pb(t_all *all);
 void				rra(t_all *all);
