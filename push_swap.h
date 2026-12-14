@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 01:21:56 by arnmoral         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 01:38:37 by arnmoral         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,4 +91,6 @@ void	bring_top_a(t_all *all, int pos);
 void	sort_simple(t_all *all);
 void	bring_top_b(t_all *all, int pos);
 void	sort_medium(t_all *all);
+void	sort_adaptive(t_all *all);
+void	sort_dispatch(t_all *all);
 #endif
