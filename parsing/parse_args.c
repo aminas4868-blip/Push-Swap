@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_args.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
+/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 23:37:27 by arnmoral         ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 11:29:11 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,14 +17,19 @@ static int	added_int(t_all *ctx, char *values)
 {
 	int	i;
 	int	val;
+	long val_verif;
 
 	i = 0;
 	val = 0;
+	val_verif = 0;
 	while (values[i])
 	{
 		while (values[i] == ' ')
 			i++;
-		val = str_to_int(&values[i]);
+		val_verif = str_to_int(&values[i]);
+		if (!is_valid_limit(val_verif))
+			return (0);
+		val = (int)str_to_int(&values[i]);
 		while (ft_isdigit(values[i]) || values[i] == '+' || values[i] == '-')
 			i++;
 		if (has_duplicate(ctx->a, val))

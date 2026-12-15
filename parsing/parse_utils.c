@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:09:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 23:35:07 by arnmoral         ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 11:30:05 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,13 @@ int	valid_sign(char *str)
 		}
 		i++;
 	}
+	return (1);
+}
+
+int	is_valid_limit(long n)
+{
+	if (n >= 2147483648 || n <= -2147483649)
+		return (0);
 	return (1);
 }
 
@@ -75,14 +82,14 @@ int	has_duplicate(t_stack stack, int value)
 	return (0);
 }
 
-int	str_to_int(const char *num)
+long	str_to_int(const char *num)
 {
-	int		result;
+	long	result;
 	int		sin;
 	int		i;
 	char	*str;
 
-	str = (char *) num;
+	str = (char *)num;
 	i = 0;
 	sin = 1;
 	result = 0;

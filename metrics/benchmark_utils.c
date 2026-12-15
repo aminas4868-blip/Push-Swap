@@ -6,7 +6,7 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 22:53:10 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/15 09:11:17 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 11:23:55 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,5 +41,5 @@ void	print_strategy(t_all *all)
 	else if (all->disorder < 0.5)
 		ft_putstr_fd("Medium / O(n*sqrt(n))\n", 2);
 	else
-		ft_putstr_fd("Complex / O(n log n)\n", 2);
+		ft_putstr_fd("Adaptive / O(n log n)\n", 2);
 }
