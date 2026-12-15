@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anas <anas@student.42lyon.fr>              +#+  +:+       +#+        */
+/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:43:04 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/14 23:23:09 by arnmoral         ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 09:13:04 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define PUSH_SWAP_H
 
 # include <stddef.h>
+# include <stdlib.h>
 
 typedef struct s_noods
 {

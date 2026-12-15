@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   benchmark_utils.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: arnmoral <arnmoral@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 22:53:10 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/14 23:04:37 by arnmoral         ###   ########.fr       */
+/*   Updated: 2026/12/15 09:11:17 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
+#include "../libft/libft.h"
 
 void	print_disorder(t_all *all)
 {
