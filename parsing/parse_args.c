@@ -6,18 +6,18 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/15 11:29:11 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 08:39:24 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
 #include "../libft/libft.h"
+#include "push_swap.h"
 
 static int	added_int(t_all *ctx, char *values)
 {
-	int	i;
-	int	val;
-	long val_verif;
+	int		i;
+	int		val;
+	long	val_verif;
 
 	i = 0;
 	val = 0;
