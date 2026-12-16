@@ -11,26 +11,26 @@ LIBFT_DIR	= libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
 SRCS		= main.c \
-			  parsing/parse_args.c \
-			  parsing/parse_flags.c \
-			  parsing/parse_utils.c \
-			  metrics/disorder.c \
-			  metrics/benchmark.c \
-			  metrics/benchmark_utils.c \
-			  sorting/sort_simple.c \
-			  sorting/sort_complex.c \
-			  sorting/sort_adaptive.c \
-			  sorting/sort_dispatch.c \
-			  sorting/sort_medium.c \
-			  sorting/sort_utils.c \
-			  operations/push.c \
-			  operations/reverse_rotate.c \
-			  operations/rotate.c \
-			  operations/swap.c \
-			  stack/stack_index.c \
-			  stack/stack_init.c \
-			  stack/stack_utils.c \
-			  stack/stack_free.c
+			  parse_args.c \
+			  parse_flags.c \
+			  parse_utils.c \
+			  disorder.c \
+			  benchmark.c \
+			  benchmark_utils.c \
+			  sort_simple.c \
+			  sort_complex.c \
+			  sort_adaptive.c \
+			  sort_dispatch.c \
+			  sort_medium.c \
+			  sort_utils.c \
+			  push.c \
+			  reverse_rotate.c \
+			  rotate.c \
+			  swap.c \
+			  stack_index.c \
+			  stack_init.c \
+			  stack_utils.c \
+			  stack_free.c
 
 OBJS		= $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
 
