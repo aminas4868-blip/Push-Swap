@@ -15,8 +15,8 @@
 
 static void	reverse_rotate(t_stack *s)
 {
-	t_noods	*last;
-	t_noods	*second_last;
+	t_node	*last;
+	t_node	*second_last;
 
 	if (s->size <= 1)
 		return ;

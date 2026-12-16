@@ -70,14 +70,14 @@ int	is_valid_int(char *str)
 
 int	has_duplicate(t_stack stack, int value)
 {
-	t_noods	*nods;
+	t_node	*node;
 
-	nods = stack.head;
-	while (nods)
+	node = stack.head;
+	while (node)
 	{
-		if (nods->value == value)
+		if (node->value == value)
 			return (1);
-		nods = nods->next;
+		node = node->next;
 	}
 	return (0);
 }

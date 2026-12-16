@@ -14,7 +14,7 @@
 
 int	is_sorted(t_stack *stack)
 {
-	t_noods	*tmp;
+	t_node	*tmp;
 
 	tmp = stack->head;
 	while (tmp && tmp->next)
@@ -28,7 +28,7 @@ int	is_sorted(t_stack *stack)
 
 int	find_min_pos(t_stack *stack)
 {
-	t_noods	*tmp;
+	t_node	*tmp;
 	int		min;
 	int		pos;
 	int		i;
@@ -52,7 +52,7 @@ int	find_min_pos(t_stack *stack)
 
 int	find_max_pos(t_stack *stack)
 {
-	t_noods	*tmp;
+	t_node	*tmp;
 	int		max;
 	int		pos;
 	int		i;

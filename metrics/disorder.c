@@ -16,25 +16,25 @@ double	compute_disorder(t_stack *a)
 {
 	double	mistakes;
 	double	total_pairs;
-	t_noods	*nods1;
-	t_noods	*nods2;
+	t_node	*node1;
+	t_node	*node2;
 
 	if ((!a->head) || (!a->head->next))
 		return (0);
-	nods1 = a->head;
+	node1 = a->head;
 	mistakes = 0;
 	total_pairs = 0;
-	while (nods1->next)
+	while (node1->next)
 	{
-		nods2 = nods1->next;
-		while (nods2)
+		node2 = node1->next;
+		while (node2)
 		{
 			total_pairs += 1;
-			if (nods1->value > nods2->value)
+			if (node1->value > node2->value)
 				mistakes += 1;
-			nods2 = nods2->next;
+			node2 = node2->next;
 		}
-		nods1 = nods1->next;
+		node1 = node1->next;
 	}
 	return (mistakes / total_pairs);
 }

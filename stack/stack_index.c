@@ -14,8 +14,8 @@
 
 void	assign_index(t_stack *stack)
 {
-	t_noods	*current;
-	t_noods	*tmp;
+	t_node	*current;
+	t_node	*tmp;
 
 	current = stack->head;
 	while (current)

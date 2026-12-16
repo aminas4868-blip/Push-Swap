@@ -15,7 +15,7 @@
 
 void	free_stack(t_stack *stack)
 {
-	t_noods	*tmp;
+	t_node	*tmp;
 
 	while (stack->head)
 	{

@@ -93,7 +93,7 @@ done
 ### Data structures
 
 Each stack is a singly linked list (`t_stack`: `head`, `end`, `size`) whose
-nodes (`t_noods`) store a `value` and an `index`. The `index` is the **rank**
+nodes (`t_node`) store a `value` and an `index`. The `index` is the **rank**
 of the value in the sorted list (0 for the smallest, n-1 for the largest). It
 is computed once, after parsing, by `assign_index`.
 

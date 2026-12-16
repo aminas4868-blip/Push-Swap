@@ -15,8 +15,8 @@
 
 static void	swap(t_stack *ps)
 {
-	t_noods	*first;
-	t_noods	*second;
+	t_node	*first;
+	t_node	*second;
 
 	if (ps->size <= 1)
 		return ;

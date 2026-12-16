@@ -15,7 +15,7 @@
 
 static void	push_node(t_stack *src, t_stack *dst)
 {
-	t_noods	*node;
+	t_node	*node;
 
 	if (src->size == 0)
 		return ;

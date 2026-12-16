@@ -15,7 +15,7 @@
 
 static void	rotate(t_stack *s)
 {
-	t_noods	*first;
+	t_node	*first;
 
 	if (s->size <= 1)
 		return ;

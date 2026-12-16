@@ -13,35 +13,35 @@
 #include "push_swap.h"
 #include <stdlib.h>
 
-static t_noods	*make_noods(int val)
+static t_node	*make_noods(int val)
 {
-	t_noods	*nods;
+	t_node	*node;
 
-	nods = malloc(sizeof(t_noods));
-	if (!nods)
+	node = malloc(sizeof(t_node));
+	if (!node)
 		return (NULL);
-	nods->value = val;
-	nods->index = 0;
-	nods->next = NULL;
-	return (nods);
+	node->value = val;
+	node->index = 0;
+	node->next = NULL;
+	return (node);
 }
 
 int	add_stack_back(t_stack *pil, int val)
 {
-	t_noods	*nods;
+	t_node	*node;
 
-	nods = make_noods(val);
-	if (!nods)
+	node = make_noods(val);
+	if (!node)
 		return (0);
 	if (!pil->head)
 	{
-		pil->head = nods;
-		pil->end = nods;
+		pil->head = node;
+		pil->end = node;
 	}
 	else
 	{
-		pil->end->next = nods;
-		pil->end = nods;
+		pil->end->next = node;
+		pil->end = node;
 	}
 	pil->size += 1;
 	return (1);

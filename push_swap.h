@@ -20,12 +20,12 @@ typedef struct s_noods
 	int				value;
 	int				index;
 	struct s_noods	*next;
-}					t_noods;
+}					t_node;
 
 typedef struct s_stack
 {
-	t_noods			*head;
-	t_noods			*end;
+	t_node			*head;
+	t_node			*end;
 	int				size;
 }					t_stack;
 
