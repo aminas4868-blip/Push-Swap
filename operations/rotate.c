@@ -1,16 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   rotate.c                                          :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: arnmoral <arnmoral@student.42lyon.fr>     #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/12/10 23:45:59 by arnmoral         #+#    #+#              */
-/*   Updated: 2026/12/14 01:43:54 by arnmoral        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   rotate.c                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/10 23:45:59 by arnmoral          #+#    #+#             */
+/*   Updated: 2026/12/16 09:02:07 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../push_swap.h"
+#include "push_swap.h"
 #include <unistd.h>
 
 static void	rotate(t_stack *s)

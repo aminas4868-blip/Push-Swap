@@ -6,11 +6,11 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:05:36 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/16 08:39:24 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 09:28:21 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft/libft.h"
+#include "libft.h"
 #include "push_swap.h"
 
 static int	added_int(t_all *ctx, char *values)

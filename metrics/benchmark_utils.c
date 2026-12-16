@@ -6,12 +6,12 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 22:53:10 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/15 11:23:55 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 08:52:14 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../push_swap.h"
-#include "../libft/libft.h"
+#include "push_swap.h"
+#include "libft.h"
 
 void	print_disorder(t_all *all)
 {

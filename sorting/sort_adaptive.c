@@ -9,7 +9,8 @@
 /*   Updated: 2026/12/14 02:12:19 by arnmoral         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
+#include "push_swap.h"
 
 void	sort_adaptive(t_all *all)
 {

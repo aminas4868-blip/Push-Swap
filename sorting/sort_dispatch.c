@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   sort_dispatch.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: arnmoral <arnmoral@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 01:39:37 by arnmoral          #+#    #+#             */
-/*   Updated: 2026/12/14 02:12:20 by arnmoral         ###   ########.fr       */
+/*   Updated: 2026/12/16 09:32:35 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../push_swap.h"
+#include "push_swap.h"
 
 void	sort_dispatch(t_all *all)
 {

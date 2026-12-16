@@ -14,7 +14,6 @@
 # define PUSH_SWAP_H
 
 # include <stddef.h>
-# include <stdlib.h>
 
 typedef struct s_noods
 {

@@ -6,11 +6,11 @@
 /*   By: anbahach <anbahach@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 09:09:57 by anbahach          #+#    #+#             */
-/*   Updated: 2026/12/15 11:30:05 by anbahach         ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 09:11:07 by anbahach         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft/libft.h"
+#include "libft.h"
 #include "push_swap.h"
 
 int	valid_sign(char *str)

@@ -9,7 +9,9 @@
 /*   Updated: 2026/12/14 23:44:15 by arnmoral         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
+#include "push_swap.h"
+#include <stdlib.h>
 
 void	free_stack(t_stack *stack)
 {

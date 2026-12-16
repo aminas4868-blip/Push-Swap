@@ -9,7 +9,9 @@
 /*   Updated: 2026/12/14 02:12:25 by arnmoral         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
+#include "push_swap.h"
+#include <stdlib.h>
 
 static int	chunk_size(int size)
 {
